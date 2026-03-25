@@ -1,0 +1,93 @@
+name: tech_therdal
+description: Tech Therdal Flutter Application
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# --------------------------------------------------
+# 📦 DEPENDENCIES
+# --------------------------------------------------
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🍎 Cupertino icons
+  cupertino_icons: ^1.0.6
+
+  # 🌍 Networking (FastAPI backend)
+  http: ^1.2.0
+
+  # 📍 Location & Maps
+  google_maps_flutter: ^2.5.0
+  geolocator: ^9.0.2
+  geocoding: ^2.0.5
+
+  # ✍️ Fonts
+  google_fonts: ^6.1.0
+
+  # 🌐 Internationalization
+  intl: ^0.19.0
+
+  # 📊 Charts & Analytics
+  fl_chart: ^0.66.0
+
+  # 🖼 Image picker
+  image_picker: ^1.0.7
+
+  # 💾 Local storage (JWT, settings)
+  shared_preferences: ^2.2.2
+
+  # 🧩 State management
+  provider: ^6.0.5
+
+# --------------------------------------------------
+# 🛠 DEV DEPENDENCIES
+# --------------------------------------------------
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+  # 🔥 Native splash screen
+  flutter_native_splash: ^2.4.1
+
+  # 📱 App launcher icons
+  flutter_launcher_icons: ^0.13.1
+
+# --------------------------------------------------
+# 🎨 FLUTTER CONFIG
+# --------------------------------------------------
+flutter:
+  uses-material-design: true
+
+  # 📂 ASSETS
+  assets:
+    - assets/images/
+
+# --------------------------------------------------
+# 📱 APP ICON CONFIG
+# --------------------------------------------------
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/images/app_logo.png
+  min_sdk_android: 21
+
+# --------------------------------------------------
+# 🚀 NATIVE SPLASH SCREEN CONFIG
+# --------------------------------------------------
+flutter_native_splash:
+  color: "#0F172A"
+  image: assets/images/app_logo.png
+  fullscreen: true
+
+  android: true
+  ios: true
+
+  android_12:
+    color: "#0F172A"
+    image: assets/images/app_logo.png
